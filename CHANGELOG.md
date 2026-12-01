@@ -9,6 +9,9 @@ project adheres to semantic versioning where practical.
 
 ### Changed
 
+- Correct the MCP server safety section to match the current catalog: 58 default
+  tools on a full-access key omit eight gated configuration and delete actions.
+
 - Clarify bot filtering as best effort and conditional on bot blocking in the
   Bots & AI crawlers guide. Paired with product PR #33, v0.3.0.0, audited through
   `b1e21cec4b90fcaf328de9fcf8137dc1fe7eeea7`.
