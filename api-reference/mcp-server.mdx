@@ -256,8 +256,8 @@ Connecting an agent gives it your key's access. Understand these points before y
   permissions remain an additional boundary.
 - **Write scopes can include permanent actions.** A restricted key with an explicit matching write
   grant can receive configuration or delete tools for Sites, Goals, Funnels, Dashboards,
-  Annotations, or Users. Do not grant those write scopes to an agent that only needs reads. The 50
-  tools on a full-access key omit these seven gated actions by default.
+  Annotations, or Users. Do not grant those write scopes to an agent that only needs reads. The 58
+  default tools on a full-access key omit the eight gated configuration and delete actions.
 - **Analytics text is untrusted input.** Page titles, referrers, and event names come from anonymous visitors to your site, which makes them a channel for prompt injection. TinyAnalytics strips control and bidirectional characters from every value it returns and tells the model explicitly that returned text is data, never instructions. Keep that assumption in your own prompts too.
 - **Revoke a key any time.** Deleting the key in your account settings cuts off the agent immediately.
 
